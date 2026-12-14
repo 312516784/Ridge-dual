@@ -1,0 +1,53 @@
+{
+  "equal_window_channel_target_lead_scaled_mse": {
+    "slice_anchors0": {
+      "issued": 0.4978433805677944,
+      "drain": 0.5015737075013075,
+      "end": 0.5028022052791333
+    },
+    "slice_anchors4": {
+      "issued": 0.47801087435215617,
+      "drain": 0.4823777611839257,
+      "end": 0.482430286600104
+    },
+    "whole_anchors0": {
+      "issued": 0.5018388398799605,
+      "drain": 0.4996583734777135,
+      "end": 0.49871675469331556
+    },
+    "whole_anchors4": {
+      "issued": 0.4726736399343056,
+      "drain": 0.4706309096991421,
+      "end": 0.4708230264055972
+    }
+  },
+  "four_minus_zero": {
+    "slice": {
+      "issued": -0.019832506215638257,
+      "drain": -0.01919594631738175,
+      "end": -0.02037191867902932,
+      "issued_lower_windows": 5,
+      "issued_lower_targets": 11
+    },
+    "whole": {
+      "issued": -0.029165199945654863,
+      "drain": -0.029027463778571405,
+      "end": -0.027893728287718356,
+      "issued_lower_windows": 6,
+      "issued_lower_targets": 11
+    }
+  },
+  "probe": "probe_4",
+  "target_dates": [
+    "2023-11-15",
+    "2023-11-28"
+  ],
+  "issues": [
+    "2023-10-16",
+    "2023-11-27"
+  ],
+  "common_drain": "2023-12-27",
+  "archive_target_hash_pairs_verified": 1376,
+  "signed_scores_per_arm": 282945600,
+  "note": "Retrospective comparison of archived predictions at issue time on withheld targets."
+}

@@ -1,0 +1,17 @@
+{
+  "selected_model": "Ridge-dual",
+  "selected_variant": "half_consensus",
+  "evaluation": "Original-S clean, 2024",
+  "windows_per_region": 337,
+  "ranked_cells_per_model": 88,
+  "external_baseline_count": 26,
+  "selection_requirement": {
+    "aggregate_rank": 1,
+    "minimum_top_two_cells": 79
+  },
+  "selection_order": [
+    "mean_rank",
+    "mean_regional_nrmse"
+  ],
+  "selection_used_2024_test_results": true
+}

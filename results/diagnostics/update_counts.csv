@@ -1,0 +1,81 @@
+scenario,window,issues,lag_days,history_perturbation,feedback_perturbation,scoring_truth,Ridge_dual_days,STBP_bank,ADAPT_Z_batches,COSA_complete_blocks,COSA_steps,COSA_partial_blocks,COSA_closed_pending,Ridge_dual_days_by_last_issue,STBP_bank_by_last_issue,ADAPT_Z_batches_by_last_issue,COSA_blocks_by_last_issue
+Clean,Mountains,337,0,none,none,clean,366,337,314,7,21,0,1,336,307,284,7
+Clean,Basin,337,0,none,none,clean,366,337,314,10,30,0,1,336,307,284,10
+Clean,Plateau,337,0,none,none,clean,366,337,314,7,21,0,0,336,307,284,7
+Clean,River valley,337,0,none,none,clean,366,337,314,8,24,0,0,336,307,284,8
+Clean,Alluvial plain,337,0,none,none,clean,366,337,314,10,30,0,0,336,307,284,10
+Clean,Coast,337,0,none,none,clean,366,337,314,10,30,0,2,336,307,284,10
+Clean,Lakes,337,0,none,none,clean,366,337,314,10,30,0,1,336,307,284,10
+Clean,Coastal cities,337,0,none,none,clean,366,337,314,9,27,0,1,336,307,284,9
+2-day delay,Mountains,335,2,none,none,clean,364,335,312,7,21,0,1,332,303,280,7
+2-day delay,Basin,335,2,none,none,clean,364,335,312,10,30,0,1,332,303,280,10
+2-day delay,Plateau,335,2,none,none,clean,364,335,312,7,21,0,0,332,303,280,7
+2-day delay,River valley,335,2,none,none,clean,364,335,312,8,24,0,0,332,303,280,8
+2-day delay,Alluvial plain,335,2,none,none,clean,364,335,312,10,30,0,0,332,303,280,10
+2-day delay,Coast,335,2,none,none,clean,364,335,312,10,30,0,2,332,303,280,10
+2-day delay,Lakes,335,2,none,none,clean,364,335,312,10,30,0,1,332,303,280,10
+2-day delay,Coastal cities,335,2,none,none,clean,364,335,312,9,27,0,1,332,303,280,9
+7-day delay,Mountains,330,7,none,none,clean,359,330,307,7,21,0,1,322,293,270,7
+7-day delay,Basin,330,7,none,none,clean,359,330,307,10,30,0,1,322,293,270,10
+7-day delay,Plateau,330,7,none,none,clean,359,330,307,7,21,0,0,322,293,270,7
+7-day delay,River valley,330,7,none,none,clean,359,330,307,7,21,0,1,322,293,270,7
+7-day delay,Alluvial plain,330,7,none,none,clean,359,330,307,9,27,0,1,322,293,270,9
+7-day delay,Coast,330,7,none,none,clean,359,330,307,10,30,0,1,322,293,270,10
+7-day delay,Lakes,330,7,none,none,clean,359,330,307,9,27,0,2,322,293,270,9
+7-day delay,Coastal cities,330,7,none,none,clean,359,330,307,9,27,0,1,322,293,270,9
+Spatial blocks,Mountains,337,0,spatial-block,none,clean,366,337,314,7,21,0,1,336,307,284,7
+Spatial blocks,Basin,337,0,spatial-block,none,clean,366,337,314,10,30,0,1,336,307,284,10
+Spatial blocks,Plateau,337,0,spatial-block,none,clean,366,337,314,7,21,0,0,336,307,284,7
+Spatial blocks,River valley,337,0,spatial-block,none,clean,366,337,314,8,24,0,0,336,307,284,8
+Spatial blocks,Alluvial plain,337,0,spatial-block,none,clean,366,337,314,10,30,0,0,336,307,284,10
+Spatial blocks,Coast,337,0,spatial-block,none,clean,366,337,314,10,30,0,3,336,307,284,10
+Spatial blocks,Lakes,337,0,spatial-block,none,clean,366,337,314,10,30,0,1,336,307,284,10
+Spatial blocks,Coastal cities,337,0,spatial-block,none,clean,366,337,314,9,27,0,1,336,307,284,9
+History gaps,Mountains,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,Basin,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,Plateau,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,River valley,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,Alluvial plain,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,Coast,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,Lakes,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+History gaps,Coastal cities,337,0,day-gap,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Mountains,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Basin,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Plateau,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,River valley,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Alluvial plain,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Coast,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Lakes,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Particle outage,Coastal cities,337,0,particles,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Mountains,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Basin,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Plateau,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,River valley,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Alluvial plain,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Coast,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Lakes,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Gas outage,Coastal cities,337,0,gases,none,clean,366,337,314,12,36,0,1,336,307,284,12
+Input noise,Mountains,337,0,noise,none,clean,366,337,314,7,21,0,1,336,307,284,7
+Input noise,Basin,337,0,noise,none,clean,366,337,314,10,30,0,1,336,307,284,10
+Input noise,Plateau,337,0,noise,none,clean,366,337,314,7,21,0,0,336,307,284,7
+Input noise,River valley,337,0,noise,none,clean,366,337,314,8,24,0,0,336,307,284,8
+Input noise,Alluvial plain,337,0,noise,none,clean,366,337,314,10,30,0,0,336,307,284,10
+Input noise,Coast,337,0,noise,none,clean,366,337,314,10,30,0,2,336,307,284,10
+Input noise,Lakes,337,0,noise,none,clean,366,337,314,10,30,0,1,336,307,284,10
+Input noise,Coastal cities,337,0,noise,none,clean,366,337,314,9,27,0,1,336,307,284,9
+Input and feedback noise,Mountains,337,0,noise,noise,clean,366,337,314,7,21,0,1,336,307,284,7
+Input and feedback noise,Basin,337,0,noise,noise,clean,366,337,314,10,30,0,1,336,307,284,10
+Input and feedback noise,Plateau,337,0,noise,noise,clean,366,337,314,7,21,0,0,336,307,284,7
+Input and feedback noise,River valley,337,0,noise,noise,clean,366,337,314,8,24,0,0,336,307,284,8
+Input and feedback noise,Alluvial plain,337,0,noise,noise,clean,366,337,314,10,30,0,0,336,307,284,10
+Input and feedback noise,Coast,337,0,noise,noise,clean,366,337,314,10,30,0,2,336,307,284,10
+Input and feedback noise,Lakes,337,0,noise,noise,clean,366,337,314,10,30,0,1,336,307,284,10
+Input and feedback noise,Coastal cities,337,0,noise,noise,clean,366,337,314,9,27,0,1,336,307,284,9
+Feedback-only noise (auxiliary),Mountains,337,0,none,noise,clean,366,337,314,7,21,0,1,336,307,284,7
+Feedback-only noise (auxiliary),Basin,337,0,none,noise,clean,366,337,314,10,30,0,1,336,307,284,10
+Feedback-only noise (auxiliary),Plateau,337,0,none,noise,clean,366,337,314,7,21,0,0,336,307,284,7
+Feedback-only noise (auxiliary),River valley,337,0,none,noise,clean,366,337,314,8,24,0,0,336,307,284,8
+Feedback-only noise (auxiliary),Alluvial plain,337,0,none,noise,clean,366,337,314,10,30,0,0,336,307,284,10
+Feedback-only noise (auxiliary),Coast,337,0,none,noise,clean,366,337,314,10,30,0,2,336,307,284,10
+Feedback-only noise (auxiliary),Lakes,337,0,none,noise,clean,366,337,314,10,30,0,1,336,307,284,10
+Feedback-only noise (auxiliary),Coastal cities,337,0,none,noise,clean,366,337,314,9,27,0,1,336,307,284,9

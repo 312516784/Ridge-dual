@@ -1,0 +1,64 @@
+{
+  "start": "2023-11-17",
+  "end": "2024-12-31",
+  "order": [
+    "PM2.5",
+    "PM10",
+    "O3",
+    "NO2",
+    "SO2",
+    "CO"
+  ],
+  "field": "341b2cdce795582210263c43f64e4603bae4189a33ea9715809e65e31d4f66f4",
+  "coordinates": "4edf72bed292d9cf1d1cd3e81f28bf435cdb5bcd0411257572531ff217501867",
+  "regions": [
+    {
+      "tile": "sw/NorthWest",
+      "grid": "ae72220f27a163eb81c39b09a5f44278e6471fa6fc55b9cefe0332a83e4c7fe6",
+      "values": "0228c12ea70e2cb80ff084e5e6177135273809c5916315ddc23638f7ea768826",
+      "mask": "32ffccd1d33b5535844bb5e2534f12da904bde4bbe7cd1dbf60f023752f0224c"
+    },
+    {
+      "tile": "sw/NorthEast",
+      "grid": "50111109d837e2f629a8d9cb2e03b938d7530f45e69630bc06c41191f375b8ad",
+      "values": "4e99d4e27447003e72a9d0f26f057a6ff7f8b2d208ac00a3f882d7ecee99c951",
+      "mask": "28c88bfae2254e4199a7c8dd2c2f18b2fe83a8526eda3695f3679d88980d0796"
+    },
+    {
+      "tile": "sw/SouthWest",
+      "grid": "5e6ff5ede491d8f38d817c309f3027422e536ce272d3d7997c52b518d223d3fa",
+      "values": "a7c28dae7bc44231a92151e8fcece97e9746e1741b9354ca996f3319deecd7c4",
+      "mask": "d76dafca0190a572e23391bb4cf6dd0742fe861e26b1f58fbc47dfe2c5d77384"
+    },
+    {
+      "tile": "sw/SouthEast",
+      "grid": "f8d5e81f5bb45172d052dc762fd1fda4fce214d0e4dc3069140c02515bbc2be4",
+      "values": "229e0cc577472e4458ac04390c0b67e55a9e3fad3349a5c654adb5bce32980bb",
+      "mask": "09607ccba1de1b37189b2b4f97f893a00e1ddeb8dad1487f64f7713c19faefaf"
+    },
+    {
+      "tile": "east/NorthWest",
+      "grid": "9078c27f3a6367c5e03c67d27a353e016d66a64dac59f8f6f308a87ccee42d67",
+      "values": "54a6cde8c476e13464e0e0c8ea3ff8f642ae2245af31c512d9ae9cd8e474561e",
+      "mask": "5d088d726d09330fdf92fc78947fb33e151b418741b7e2b84265f76053a9e6ec"
+    },
+    {
+      "tile": "east/NorthEast",
+      "grid": "6f454fa044a360177d11b7d0432032edcd18d6066a65784d7863b54c29c905a2",
+      "values": "1e2d70843ee33cc4b2bbba38151c49b94b3f7d7cb98956f63d1e63626eab869a",
+      "mask": "46585c2786c57f9b37c2f69259d6d3ca4a0dacf79a95dc2f91208bdf1b2e7911"
+    },
+    {
+      "tile": "east/SouthWest",
+      "grid": "7cd3166259befa0c5f5c95c0a9e5728f59d617bd82d8ad0fbf10530493330fb4",
+      "values": "31815013ecfd1e87cf8a87d1fde1effdecf6d1d881ad108116f4e713b7b44edc",
+      "mask": "e98025bf146cf885ffb125ae29001dfea9095576693795633a7ec1ad7305fe3c"
+    },
+    {
+      "tile": "east/SouthEast",
+      "grid": "6bc77b40df91d45b22419cfa4d01fdc10ca8f5c2f93cab35ffa7bb39749981a5",
+      "values": "38c2a94ff53a276bbb7bc2ea4f0945783ece330f95f08095d82991c79e58c98e",
+      "mask": "5029af02e917a2ea2b32a762733cb36afbf342e3c0e0d0a396dfe0ad15fddac6"
+    }
+  ]
+}

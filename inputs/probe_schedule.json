@@ -1,0 +1,76 @@
+{
+  "slice": {
+    "per_window_event_ledger_sha256": "c5cf0592149f8d6839a2a7101e7df0c124a658ee7288aecbb2fe379a968f7703",
+    "pairs": 10080,
+    "first_delivery": "2023-01-01",
+    "last_delivery": "2023-12-31",
+    "admitted": 8400,
+    "held": 1680,
+    "nonempty_days": 309,
+    "seals": [
+      {
+        "date": "2023-03-30",
+        "nonempty_days": 75,
+        "pairs": 1815
+      },
+      {
+        "date": "2023-06-28",
+        "nonempty_days": 76,
+        "pairs": 2280
+      },
+      {
+        "date": "2023-09-26",
+        "nonempty_days": 76,
+        "pairs": 2280
+      },
+      {
+        "date": "2023-12-25",
+        "nonempty_days": 76,
+        "pairs": 2004
+      }
+    ],
+    "final_delivery_by_probe": {
+      "probe_1": "2023-02-28",
+      "probe_2": "2023-05-28",
+      "probe_3": "2023-08-28",
+      "probe_4": "2023-11-28"
+    }
+  },
+  "whole": {
+    "per_window_event_ledger_sha256": "e5550ef757b526bfb8ecbb30231cdf7a0529378a915224cf50b32b417838737b",
+    "pairs": 10080,
+    "first_delivery": "2023-01-30",
+    "last_delivery": "2023-12-31",
+    "admitted": 8400,
+    "held": 1680,
+    "nonempty_days": 336,
+    "seals": [
+      {
+        "date": "2023-03-30",
+        "nonempty_days": 60,
+        "pairs": 1380
+      },
+      {
+        "date": "2023-06-28",
+        "nonempty_days": 90,
+        "pairs": 2280
+      },
+      {
+        "date": "2023-09-26",
+        "nonempty_days": 90,
+        "pairs": 2280
+      },
+      {
+        "date": "2023-12-25",
+        "nonempty_days": 90,
+        "pairs": 2283
+      }
+    ],
+    "final_delivery_by_probe": {
+      "probe_1": "2023-03-29",
+      "probe_2": "2023-06-26",
+      "probe_3": "2023-09-26",
+      "probe_4": "2023-12-27"
+    }
+  }
+}

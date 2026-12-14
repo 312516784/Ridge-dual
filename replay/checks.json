@@ -1,0 +1,90 @@
+{
+  "east/NorthEast": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1564,
+    "dual_attempts": 1565,
+    "trace": {
+      "input_history_sha256": "c05fbab70bb5845e21a965f0e2e68fe488771fd8e49164029235b1e6fc11757d",
+      "released_truth_sha256": "9179030c2f9ad16f7d4493c7a3e67cc39ae87a5797834cc229c7da14887f7eaa",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "east/NorthWest": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1582,
+    "dual_attempts": 1583,
+    "trace": {
+      "input_history_sha256": "e33e24b7924df6c2e80f7c9c0e9c57bf4aa8968eae2edbfc97a05516b515de5e",
+      "released_truth_sha256": "74df6a7039fbe73de3130f95b98e6d8005cf2e6ff9492e257d6c37ef094c28fa",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "east/SouthEast": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1579,
+    "dual_attempts": 1579,
+    "trace": {
+      "input_history_sha256": "09945b2537bbb011f507d52a3be5b85b63990c178b863107043f695c77cf5326",
+      "released_truth_sha256": "462c5f17e3a39a96f00a7d31d90eebcbb643638dbc2e5d79fc0c79d13d95be7f",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "east/SouthWest": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1571,
+    "dual_attempts": 1571,
+    "trace": {
+      "input_history_sha256": "f7be055202859c7c4fdef3b8f83d80ebb751dcab95adfc266ebc826cc5437cc3",
+      "released_truth_sha256": "be65281efa9e2dd791795cba0f0e2fb3693d661e34f139e22a6df22efd722cc8",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "sw/NorthEast": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1578,
+    "dual_attempts": 1578,
+    "trace": {
+      "input_history_sha256": "44e9a92c5c4d57646cb72a7414076641efc6c7fbe478b70dbb49b89c2d268372",
+      "released_truth_sha256": "3f9cc1b14e8afac639727781b269bce9bd54915144148382897f44770d5dd7bf",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "sw/NorthWest": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1592,
+    "dual_attempts": 1592,
+    "trace": {
+      "input_history_sha256": "1bad65f472719fd69ff539f8138c9a2c8fb7e222a3a9fc470486e49883147350",
+      "released_truth_sha256": "2447a2fe3efd10472f22f1c9f9b1811c42a883969b00bd0da2cb8df89e80d3e1",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "sw/SouthEast": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1596,
+    "dual_attempts": 1596,
+    "trace": {
+      "input_history_sha256": "9942700830ac2a89e2d3e1a48527bc5ce83b3fa45c45a3fb35f969142bb80f7e",
+      "released_truth_sha256": "0f4f944798d67a40ae6cb31115f20abce8f9fc726df29907d94f7a8e526c1599",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  },
+  "sw/SouthWest": {
+    "signed_and_half_hash_match": 337,
+    "diagnostics_match": true,
+    "dual_accepted": 1624,
+    "dual_attempts": 1624,
+    "trace": {
+      "input_history_sha256": "f515fbc423b0fbc206c5bcab18ff520a98fded7ff0319353c735e31892609143",
+      "released_truth_sha256": "435e9aa19d9b4922af43bc5b0f95185c83a952ae147af98c757b36d524eba909",
+      "feedback_addresses_sha256": "0e7c68297e65a18e6ec6d02c5ce6723bac46948a32d7d28b8cd69ad04d469277"
+    }
+  }
+}

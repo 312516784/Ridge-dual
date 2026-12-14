@@ -1,0 +1,18 @@
+{
+  "comparison_family": "Check of alternate preprocessing against archived inputs, never a training intervention",
+  "area": {
+    "days": [
+      "2024-02-15",
+      "2024-05-15",
+      "2024-09-14",
+      "2024-12-31"
+    ],
+    "channels": 6,
+    "grid_pairs": 192,
+    "totals": {
+      "paired": 2694720,
+      "missing": 192,
+      "bit_equal_float32": 12
+    }
+  }
+}

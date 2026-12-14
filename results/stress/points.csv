@@ -1,0 +1,10 @@
+calendar,arm,nRMSE
+common,D0,0.5943916584825154
+common,D2,0.6032903201926062
+common,D7,0.611967561931808
+annual,clean,0.6016982591389953
+annual,noisy_inputs,0.6021675652720607
+annual,noisy_inputs_feedback,0.6021677864550848
+annual,pure_feedback,0.6016984690892017
+annual,particles_missing,0.6033000551780782
+annual,gases_missing,0.6071161339590386

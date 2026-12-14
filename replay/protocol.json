@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-13",
+  "name": "Original-S 2024 four-arm controlled replay",
+  "arms": [
+    "A zero residual",
+    "B unconstrained",
+    "C radial only",
+    "D deployed dual"
+  ],
+  "readout": [
+    "projection primary",
+    "half-consensus sensitivity"
+  ],
+  "n": 337,
+  "h": 30,
+  "history_days": 45,
+  "release_delay": 0,
+  "issue0": "2023-12-31",
+  "end": "2024-12-31",
+  "regions": [
+    "east/NorthEast",
+    "east/NorthWest",
+    "east/SouthEast",
+    "east/SouthWest",
+    "sw/NorthEast",
+    "sw/NorthWest",
+    "sw/SouthEast",
+    "sw/SouthWest"
+  ],
+  "channels": [
+    "PM2.5",
+    "PM10",
+    "O3",
+    "NO2",
+    "SO2",
+    "CO"
+  ],
+  "cells": [
+    11368,
+    15788,
+    12555,
+    16129,
+    15876,
+    15070,
+    13684,
+    11810
+  ],
+  "score_sd": [
+    [
+      27.701002015252772,
+      47.224672464852354,
+      40.181591084550575,
+      12.216070598817971,
+      4.0529385233566835,
+      0.263527898861759
+    ],
+    [
+      27.085870926758613,
+      55.121965219923894,
+      38.82630719498339,
+      11.40412577513656,
+      4.395909853191562,
+      0.26745917422249943
+    ],
+    [
+      17.03109084138455,
+      26.46056816957592,
+      33.1802006891765,
+      9.505840803089095,
+      1.9379822893619252,
+      0.14212303619297706
+    ],
+    [
+      19.10886843498421,
+      28.405571230408697,
+      32.340626826226206,
+      7.766273745347614,
+      2.012760366429731,
+      0.14793518524747748
+    ],
+    [
+      13.946620677224969,
+      19.21052753721269,
+      26.077859759590122,
+      5.24811929319566,
+      2.212017209644634,
+      0.12809952960933285
+    ],
+    [
+      11.206925789690821,
+      15.68453426728914,
+      21.252543492689664,
+      4.249992059429172,
+      2.7026279489331198,
+      0.11929937972279593
+    ],
+    [
+      12.903639591875418,
+      17.40884528098417,
+      25.56898472565485,
+      4.547602188274019,
+      1.9235922152313003,
+      0.12083457115525978
+    ],
+    [
+      11.932367964262518,
+      17.37529403133529,
+      23.629434337080276,
+      3.842608621016304,
+      1.8685264213701798,
+      0.11215376651843316
+    ]
+  ],
+  "nboot": 2000,
+  "blocks": [
+    30,
+    60
+  ],
+  "seed": "2026+length",
+  "pairs": [
+    "BA",
+    "CB",
+    "DC",
+    "DB",
+    "DA"
+  ],
+  "archived_weights": {
+    "east/NorthEast": "aa77cf7d4c0bef6446bc787b10dde8d1e6a458e0f9584adbbbed428f85051bc4",
+    "east/NorthWest": "a634c5dd889fe5e0c3324ace7cbfd50305cad096c55e9cc3f3de9fc8635acbb4",
+    "east/SouthEast": "67ea789259ab6f3ceef54d864195d06f47d9cb4dfaa84c4048694a70e0d79ec0",
+    "east/SouthWest": "891565d40b4c93f3a0d089f625a7f7f2ca2672f4058a8468c6c881285b9da304",
+    "sw/NorthEast": "50ae86cd6092064b91ce3ffb98410873bb238ce3e2d6934cd88b1f109aa43361",
+    "sw/NorthWest": "2668ba661a00082afc8edc6039c3adfb2ace2a4b5aa9bf9882b619807b4b7633",
+    "sw/SouthEast": "afc78c0be7cdfdf474629796ca77d1d8d2c016fcd5b49b5358d1f79c4da4fd96",
+    "sw/SouthWest": "ea13ed2b71a1cf61a76d6029e19b95062bb5cb03f1922d4765d37dd3229d62fa"
+  },
+  "torch": "2.11.0+cu128",
+  "cpu_threads": 2,
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "code": "45eddc7a5512051f4ceae6ce2166d8c3b1915536883bb5ca8a7a509f7eb43e03",
+  "cost": "sum of CPU finish_day calls across 48 heads per feedback day, excludes shared input/moment generation, seal, audit, readout, scoring and I/O. No head for A.",
+  "history": "equal valid-day average pre-readout scaled MSE at block seal and final release on each of the four common training blocks. Not holdouts."
+}
