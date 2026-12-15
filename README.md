@@ -2,11 +2,11 @@
 
 Ridge-dual updates a regional air quality forecast when observations arrive. A single day of observations can verify one lead from each of up to 30 earlier forecasts. The model updates 720 residual coefficients per window and limits increases in loss on up to four earlier time blocks.
 
-This repository accompanies *Incremental computing with bounded residual learning for regional air quality forecasting under delayed feedback*. It contains the model code, daily sufficient statistics, aggregate results and verification scripts. **You can replay the incremental fits and check the reported scores on a CPU without downloading CHAP data.** Recreating the gridded forecasts requires [additional inputs](#data-and-field-replay).
+This repository accompanies *Incremental computing with bounded residual learning for regional air quality forecasting under delayed feedback*. It contains the model code, daily sufficient statistics, aggregate results and verification scripts. **Editors and peer reviewers can replay the incremental updates and verify the reported scores and paired intervals on a CPU without downloading CHAP data.** Recreating the gridded forecasts requires [additional inputs](#data-and-field-replay).
 
 ## Verify the results on a CPU
 
-Download or clone this repository. Open a terminal in the repository root and use a fresh Python 3.12 environment. The scripts need a writable working directory and Python assertions enabled. After installation, they run offline.
+For peer review, download or clone this repository under the [Terms of use](#terms-of-use). Open a terminal in the repository root and use a fresh Python 3.12 environment. The scripts need a writable working directory and Python assertions enabled. After installation, they run offline.
 
 ~~~sh
 python -m pip install -r requirements.txt
@@ -83,3 +83,7 @@ python -B replay/reproduce.py private_fields.npz new_replay
 ~~~
 
 A new [base fit](inputs/fit_backbone.py) can differ from the archived weights. The field driver checks checkpoint digests before replay. The `code` field in [protocol.json](replay/protocol.json) is the digest recorded with the original experiment. Use [SHA256SUMS](SHA256SUMS) to verify the files in this release, including the [published replay driver](replay/reproduce.py).
+
+## Terms of use
+
+Editors and peer reviewers may download and run the authors' code and use the accompanying materials solely to verify the results reported in the associated paper. No other rights are granted by this notice. Third-party materials remain subject to their respective terms.
