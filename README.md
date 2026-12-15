@@ -6,7 +6,7 @@ This repository accompanies *Incremental computing with bounded residual learnin
 
 ## Verify the results on a CPU
 
-Download the repository at the commit cited in the paper. Open a terminal in the repository root and use a fresh Python 3.12 environment. The scripts need a writable working directory and Python assertions enabled. After installation, they run offline.
+Download or clone this repository. Open a terminal in the repository root and use a fresh Python 3.12 environment. The scripts need a writable working directory and Python assertions enabled. After installation, they run offline.
 
 ~~~sh
 python -m pip install -r requirements.txt
